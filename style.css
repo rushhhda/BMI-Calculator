@@ -1,0 +1,27 @@
+body {
+  margin: 0px;
+  padding: 0px;
+}
+
+#body {
+  text-align: center;
+  background-color: rgb(190, 228, 248);
+  height: 100vh;
+}
+#height,
+#weight {
+  margin: 20px;
+}
+h1 {
+  margin: 0px;
+}
+#result {
+  margin: 10px;
+  font-weight: bolder;
+}
+#submit {
+  background-color: white;
+  border: none;
+  height: 22px;
+  border-radius: 5px;
+}
